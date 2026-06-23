@@ -49,10 +49,10 @@ After testing both algorithms on unseen test data, the following scorecard table
 ## 🏁 Key Findings & Conclusion
 
 * **Best-Performing Algorithm: Decision Tree Regressor ($R^2 = 0.6230$)**
-  * *Justification:* The Decision Tree outperforms the linear model across every single evaluation metric. Real estate pricing is intrinsically non-linear; the value of a house can shift abruptly due to local school boundaries or proximity to coastlines. Because the decision tree handles these spatial jumps and step-like rule cutoffs dynamically, it mirrors the actual complexity of the housing market much more closely.
+  * *Justification:* Real estate prices have sharp boundaries and sudden changes. The Decision Tree splits data using step-by-step rules, which easily captures these real-world price jumps. It successfully explains 62.30% of the data variations.
   
 * **Worst-Performing Algorithm: Linear Regression ($R^2 = 0.5758$)**
-  * *Reasoning:* Linear Regression forces a flat, rigid straight surface over a highly volatile geographic layout. It assumes that house values scale at a fixed, unbending rate across the entire state. This introduces high bias (underfitting), leading to larger guessing gaps and an average error that is roughly **\$8,000 higher** per house than the Decision Tree.
+  * *Reasoning:* Linear Regression forces a single, rigid straight line across the entire dataset. It assumes prices always increase at a completely flat, fixed rate everywhere, which completely misses the complex, curved trends of the housing market.
 
 ---
 
